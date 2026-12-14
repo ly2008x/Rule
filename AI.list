@@ -14,6 +14,11 @@ DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,firebasedatabase.app
 DOMAIN-SUFFIX,app-measurement.com
+# 新增：.google 结尾的新域名（google.com 后缀匹配不到）
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,ai.studio
 
 # 2. Claude & Anthropic
 DOMAIN-SUFFIX,claude.ai
@@ -52,6 +57,9 @@ DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-KEYWORD,openai
+# 新增（可选）：ChatGPT 短域名、Sora
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,sora.com
 
 # 4. 人机验证
 DOMAIN-SUFFIX,challenges.cloudflare.com

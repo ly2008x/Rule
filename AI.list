@@ -1,5 +1,6 @@
 # AI 服务域名规则集 (Gemini / Claude / ChatGPT) —— 精简版
 # 1. Gemini & Google AI（iOS App 依赖 Google 全家桶，整段保留）
+DOMAIN-KEYWORD,google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com

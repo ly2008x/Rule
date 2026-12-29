@@ -64,3 +64,7 @@ DOMAIN-SUFFIX,sora.com
 
 # 4. 人机验证
 DOMAIN-SUFFIX,challenges.cloudflare.com
+
+# 5. Meta Muse / Meta AI
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
